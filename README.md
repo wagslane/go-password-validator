@@ -1,5 +1,7 @@
 # go-password-validator
 
+[![Version](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/wagslane/go-password-validator/releases)
+
 Simple password validator using raw entropy values. Hit the project with a star if you find it useful ⭐
 
 Supported by [Boot.dev](https://boot.dev)

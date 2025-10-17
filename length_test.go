@@ -71,32 +71,58 @@ func TestRemoveRepeatingChars(t *testing.T) {
 }
 
 func TestGetLength(t *testing.T) {
+	// aaaa -> aa (repeating)
 	actual := getLength("aaaa")
 	expected := 2
 	if actual != expected {
 		t.Errorf("Wanted %v, got %v", expected, actual)
 	}
 
+	// 11112222 -> 1122 (repeating)
 	actual = getLength("11112222")
 	expected = 4
 	if actual != expected {
 		t.Errorf("Wanted %v, got %v", expected, actual)
 	}
 
+	// aa123456 -> aa12 (sequence)
 	actual = getLength("aa123456")
 	expected = 4
 	if actual != expected {
 		t.Errorf("Wanted %v, got %v", expected, actual)
 	}
 
+	// 876543 -> 87 (reversed sequence)
 	actual = getLength("876543")
 	expected = 2
 	if actual != expected {
 		t.Errorf("Wanted %v, got %v", expected, actual)
 	}
 
+	// qwerty123456z -> qw12z (sequences)
 	actual = getLength("qwerty123456z")
 	expected = 5
+	if actual != expected {
+		t.Errorf("Wanted %v, got %v", expected, actual)
+	}
+
+	// 111222 -> 1122 (repeating)
+	actual = getLength("111222")
+	expected = 4
+	if actual != expected {
+		t.Errorf("Wanted %v, got %v", expected, actual)
+	}
+
+	// abc -> ab (sequence)
+	actual = getLength("abc")
+	expected = 2
+	if actual != expected {
+		t.Errorf("Wanted %v, got %v", expected, actual)
+	}
+
+	// qwerty -> qw (sequence)
+	actual = getLength("qwerty")
+	expected = 2
 	if actual != expected {
 		t.Errorf("Wanted %v, got %v", expected, actual)
 	}
