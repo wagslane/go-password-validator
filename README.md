@@ -1,10 +1,12 @@
 # go-password-validator
 
+[![Version](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/ginbun/go-password-validator/releases)
+
 Simple password validator using raw entropy values. Hit the project with a star if you find it useful ⭐
 
 Supported by [Boot.dev](https://boot.dev)
 
-[![](https://godoc.org/github.com/wagslane/go-password-validator?status.svg)](https://godoc.org/github.com/wagslane/go-password-validator) ![Deploy](https://github.com/wagslane/go-password-validator/workflows/Tests/badge.svg)
+[![](https://godoc.org/github.com/ginbun/go-password-validator?status.svg)](https://godoc.org/github.com/ginbun/go-password-validator) ![Deploy](https://github.com/ginbun/go-password-validator/workflows/Tests/badge.svg)
 [![Mentioned in Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go)
 
 This project can be used to front a password strength meter, or simply validate password strength on the server. Benefits:
@@ -22,7 +24,7 @@ This project can be used to front a password strength meter, or simply validate 
 Outside of a Go module:
 
 ```bash
-go get github.com/wagslane/go-password-validator
+go get github.com/ginbun/go-password-validator
 ```
 
 ## 🚀 Quick Start
@@ -31,7 +33,7 @@ go get github.com/wagslane/go-password-validator
 package main
 
 import (
-    passwordvalidator "github.com/wagslane/go-password-validator"
+    passwordvalidator "github.com/ginbun/go-password-validator"
 )
 
 func main(){
